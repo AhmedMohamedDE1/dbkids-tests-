@@ -1,0 +1,18 @@
+[
+  {
+    "scenario": "Kind anlegen mit gültigen Daten",
+    "type": "positive",
+    "action": "create",
+    "firstname": "Max",
+    "lastname": "Musterkind",
+    "birthdate": "2018-06-15"
+  },
+  {
+    "scenario": "Kind anlegen ohne Pflichtfelder",
+    "type": "negative",
+    "action": "create",
+    "firstname": "",
+    "lastname": "",
+    "birthdate": ""
+  }
+]

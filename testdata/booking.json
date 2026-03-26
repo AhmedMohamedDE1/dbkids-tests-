@@ -1,0 +1,22 @@
+[
+  {
+    "scenario": "Verbindungssuche Berlin nach München",
+    "type": "positive",
+    "departure": "Berlin Hbf",
+    "arrival": "München Hbf"
+  },
+  {
+    "scenario": "Verbindungssuche ohne Startbahnhof",
+    "type": "negative",
+    "departure": "",
+    "arrival": "München Hbf",
+    "expectedError": "Startbahnhof wählen"
+  },
+  {
+    "scenario": "Verbindungssuche ohne Zielbahnhof",
+    "type": "negative",
+    "departure": "Berlin Hbf",
+    "arrival": "",
+    "expectedError": "Zielbahnhof wählen"
+  }
+]

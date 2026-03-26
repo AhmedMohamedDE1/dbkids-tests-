@@ -1,0 +1,22 @@
+[
+  {
+    "scenario": "Buchungsliste - Alle Buchungen anzeigen",
+    "type": "positive",
+    "tab": "Alle"
+  },
+  {
+    "scenario": "Buchungsliste - Bevorstehende Buchungen",
+    "type": "positive",
+    "tab": "Bevorstehend"
+  },
+  {
+    "scenario": "Buchungsliste - Abgeschlossene Buchungen",
+    "type": "positive",
+    "tab": "Abgeschlossen"
+  },
+  {
+    "scenario": "Buchungsliste - Stornierte Buchungen",
+    "type": "positive",
+    "tab": "Storniert"
+  }
+]

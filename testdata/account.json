@@ -1,0 +1,24 @@
+[
+  {
+    "scenario": "Sprache auf Englisch umstellen",
+    "type": "positive",
+    "action": "changeLanguage",
+    "language": "English"
+  },
+  {
+    "scenario": "Passwort mit falschem altem Passwort ändern",
+    "type": "negative",
+    "action": "changePassword",
+    "currentPassword": "FalschesAltesPw!",
+    "newPassword": "NeuesPasswort@123",
+    "confirmPassword": "NeuesPasswort@123"
+  },
+  {
+    "scenario": "Passwort ändern - neue Passwörter stimmen nicht überein",
+    "type": "negative",
+    "action": "changePassword",
+    "currentPassword": "Ahmed@123",
+    "newPassword": "NeuesPasswort@123",
+    "confirmPassword": "AnderesPw@456"
+  }
+]
